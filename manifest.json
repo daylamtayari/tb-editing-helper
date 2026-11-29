@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "name": "Editing Helper",
+  "description": "Markdown-style shortcuts in the compose window: automatic bullet and numbered lists, fixed-width text between backticks, and syntax-highlighted code blocks between triple backticks.",
+  "version": "1.0.0",
+  "author": "dtayari",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "editing-helper@dtayari",
+      "strict_min_version": "128.0"
+    }
+  },
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "64": "icons/icon.svg"
+  },
+  "permissions": [
+    "compose"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "compose_action": {
+    "default_title": "Editing Helper: convert selection (lists, `code`, ```blocks```)",
+    "default_icon": "icons/icon.svg",
+    "default_area": "formattoolbar"
+  },
+  "compose_scripts": [
+    {
+      "js": [
+        "vendor/highlight.min.js",
+        "vendor/languages/awk.min.js",
+        "vendor/languages/clojure.min.js",
+        "vendor/languages/cmake.min.js",
+        "vendor/languages/dart.min.js",
+        "vendor/languages/dockerfile.min.js",
+        "vendor/languages/elixir.min.js",
+        "vendor/languages/erlang.min.js",
+        "vendor/languages/gradle.min.js",
+        "vendor/languages/groovy.min.js",
+        "vendor/languages/haskell.min.js",
+        "vendor/languages/http.min.js",
+        "vendor/languages/julia.min.js",
+        "vendor/languages/latex.min.js",
+        "vendor/languages/nginx.min.js",
+        "vendor/languages/nix.min.js",
+        "vendor/languages/ocaml.min.js",
+        "vendor/languages/pgsql.min.js",
+        "vendor/languages/powershell.min.js",
+        "vendor/languages/properties.min.js",
+        "vendor/languages/protobuf.min.js",
+        "vendor/languages/scala.min.js",
+        "vendor/languages/vim.min.js",
+        "vendor/languages/x86asm.min.js",
+        "compose/hljs-styles.js",
+        "compose/editor-helper.js"
+      ]
+    }
+  ]
+}
